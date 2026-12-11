@@ -1,0 +1,49 @@
+body {
+    background-color: goldenrod;
+    background-image: url("https://i.pinimg.com/originals/95/58/b9/9558b95660d31cdbfb19167da2a707f4.gif");
+}
+p {
+    text-align: center;
+    font-size: 300%;
+    margin-top: 25%;
+    color: lab(from firebrick 27 77 700);
+    rotate: -30deg;
+    font-family: "Fredoka";
+}
+
+.q {
+    font-size: 25%;
+}
+.w {
+    font-size: 50%;
+}
+.e {
+    font-size: 75%;
+}
+.r {
+    font-size: 100%;
+}
+.t {
+    font-size: 150%;
+}
+.y {
+    font-size: 200%;
+}
+.u {
+    font-size: 250%;
+}
+
+.fredoka-cool {
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/* here's a cool comment */
+
+/* here's a cooler comment */
+
+/* here's the absolute coolest comment of all time */
